@@ -1,0 +1,1626 @@
+2026-05-25 09:01:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:01:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:01:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:01:27 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:01:28 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:01:28 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:01:28 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:01:46 INFO  CabPage:70 - Cab page automation started..
+2026-05-25 09:01:46 INFO  CabPage:71 - Select Cabs menu and Oneway outstation trip
+2026-05-25 09:02:02 INFO  CabPage:78 - Enter Source and Destination
+2026-05-25 09:02:07 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:02:07 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:02:07 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:02:07 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:02:07 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:02:07 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:02:07 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:02:07 INFO  CabPage:92 - Select the pickup date and timing...
+2026-05-25 09:02:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:02:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:02:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:02:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:02:13 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:02:13 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:02:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:02:13 INFO  CabPage:139 - Get all cab prices, filter it and extract lowest price..
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:05:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:05:14 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:05:14 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:05:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:05:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:05:14 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:05:14 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:05:14 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:05:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:05:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:05:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:05:51 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:05:51 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:05:51 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:05:51 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:05:57 INFO  GiftCardPage:84 - Giftcard page automation started...
+2026-05-25 09:05:57 INFO  GiftCardPage:85 - Fill out all details on the gift card..
+2026-05-25 09:06:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:06:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:06:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:06:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:06:21 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:06:22 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:06:22 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:06:22 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:06:22 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:06:22 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:06:22 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:06:22 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:06:22 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:06:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:06:37 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:06:37 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:06:37 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:06:37 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:06:37 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:06:37 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:06:37 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:06:50 INFO  HotelPage:70 - Hotel page automation started...
+2026-05-25 09:06:50 INFO  HotelPage:71 - Navigate to hotel page..
+2026-05-25 09:07:30 INFO  HotelPage:115 - Set the date and time..
+2026-05-25 09:07:37 INFO  HotelPage:141 - Extract the number of adults..
+2026-05-25 09:07:43 INFO  HotelPage:170 - Hotel page automation done...
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:07:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:07:43 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:07:43 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:07:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:07:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:07:43 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:07:43 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:07:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:10:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:10:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:10:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:10:21 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:10:22 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:10:22 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:10:22 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:10:30 INFO  CabPage:70 - Cab page automation started..
+2026-05-25 09:10:30 INFO  CabPage:71 - Select Cabs menu and Oneway outstation trip
+2026-05-25 09:10:38 INFO  CabPage:78 - Enter Source and Destination
+2026-05-25 09:10:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:10:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:10:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:10:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:10:43 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:10:43 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:10:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:10:43 INFO  CabPage:92 - Select the pickup date and timing...
+2026-05-25 09:10:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:10:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:10:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:10:48 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:10:49 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:10:49 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:10:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:10:49 INFO  CabPage:139 - Get all cab prices, filter it and extract lowest price..
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:13:49 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:13:49 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:13:49 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:13:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:13:49 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:13:49 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:13:49 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:13:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:14:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:14:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:14:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:14:26 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:14:26 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:14:26 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:14:26 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:14:39 INFO  GiftCardPage:84 - Giftcard page automation started...
+2026-05-25 09:14:39 INFO  GiftCardPage:85 - Fill out all details on the gift card..
+2026-05-25 09:15:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:20 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:21 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:22 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:22 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:15:23 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:15:23 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:15:23 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:15:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:15:23 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:15:23 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:15:23 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:15:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:15:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:15:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:15:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:15:36 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:15:36 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:15:36 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:15:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:15:42 INFO  HotelPage:70 - Hotel page automation started...
+2026-05-25 09:15:42 INFO  HotelPage:71 - Navigate to hotel page..
+2026-05-25 09:16:01 INFO  HotelPage:115 - Set the date and time..
+2026-05-25 09:16:07 INFO  HotelPage:141 - Extract the number of adults..
+2026-05-25 09:16:12 INFO  HotelPage:170 - Hotel page automation done...
+2026-05-25 09:16:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:16:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:16:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:16:12 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:16:12 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:16:12 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:16:12 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:16:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:16:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:16:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:16:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:16:13 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:16:13 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:16:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:28:08 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:28:08 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:28:08 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:28:09 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:28:10 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:28:10 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:28:10 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:28:31 INFO  CabPage:68 - Cab page automation started..
+2026-05-25 09:28:36 INFO  CabPage:78 - Enter Source and Destination
+2026-05-25 09:28:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:28:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:28:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:28:42 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:28:42 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:28:42 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:28:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:28:42 INFO  CabPage:96 - Select the pickup date and timing...
+2026-05-25 09:28:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:28:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:28:49 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:28:49 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:28:49 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:28:49 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:28:49 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:28:49 INFO  CabPage:142 - Filter and extract lowest price
+2026-05-25 09:28:53 INFO  CabPage:185 - Cab automation done
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:28:53 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:28:53 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:28:53 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:28:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:28:53 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:28:53 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:28:53 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:28:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:15 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:15 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:16 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:16 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:21 INFO  CabPage:68 - Cab page automation started..
+2026-05-25 09:29:25 INFO  CabPage:78 - Enter Source and Destination
+2026-05-25 09:29:31 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:31 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:31 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:31 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:31 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:31 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:31 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:31 INFO  CabPage:96 - Select the pickup date and timing...
+2026-05-25 09:29:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:36 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:36 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:36 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:36 INFO  CabPage:142 - Filter and extract lowest price
+2026-05-25 09:29:40 INFO  CabPage:185 - Cab automation done
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:40 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:40 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:40 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:40 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:40 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:40 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:40 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:40 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:29:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:29:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:29:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:29:55 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:29:55 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:29:55 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:29:55 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:30:05 INFO  GiftCardPage:84 - Giftcard page automation started...
+2026-05-25 09:30:05 INFO  GiftCardPage:85 - Fill out all details on the gift card..
+2026-05-25 09:30:39 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:39 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:39 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:39 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:40 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:40 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:40 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:30:41 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:30:41 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:30:41 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:30:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:30:41 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:30:41 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:30:41 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:30:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:30:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:30:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:30:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:30:54 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:30:54 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:30:54 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:30:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:31:08 INFO  HotelPage:70 - Hotel page automation started...
+2026-05-25 09:31:08 INFO  HotelPage:71 - Navigate to hotel page..
+2026-05-25 09:31:40 WARN  HotelPage:104 - City not found in dropdown, using ENTER fallback
+2026-05-25 09:31:40 INFO  HotelPage:115 - Set the date and time..
+2026-05-25 09:31:48 INFO  HotelPage:141 - Extract the number of adults..
+2026-05-25 09:31:54 INFO  HotelPage:170 - Hotel page automation done...
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:31:54 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:31:54 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:31:54 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:31:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:31:54 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:31:54 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:31:54 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:31:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:04 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:04 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:04 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:04 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:11 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 09:36:18 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 09:36:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:24 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:24 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:24 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:24 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:24 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 09:36:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:38 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:38 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:38 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:38 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:38 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 09:36:41 INFO  CabPage:201 - Cab automation done
+2026-05-25 09:36:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:41 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:42 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:42 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:42 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:42 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:42 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:42 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:42 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:42 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:42 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:36:56 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:36:56 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:36:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:36:57 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:36:57 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:36:57 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:36:57 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:37:05 INFO  GiftCardPage:84 - Giftcard page automation started...
+2026-05-25 09:37:05 INFO  GiftCardPage:85 - Fill out all details on the gift card..
+2026-05-25 09:37:27 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:27 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:27 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:27 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:28 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:28 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:28 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:37:29 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:37:29 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:37:29 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:37:29 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:37:29 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:37:29 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:37:29 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:37:29 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:37:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:37:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:37:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:37:44 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:37:44 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:37:44 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:37:44 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:37:54 INFO  HotelPage:70 - Hotel page automation started...
+2026-05-25 09:37:54 INFO  HotelPage:71 - Navigate to hotel page..
+2026-05-25 09:38:07 WARN  HotelPage:104 - City not found in dropdown, using ENTER fallback
+2026-05-25 09:38:08 INFO  HotelPage:115 - Set the date and time..
+2026-05-25 09:38:14 INFO  HotelPage:141 - Extract the number of adults..
+2026-05-25 09:38:19 INFO  HotelPage:170 - Hotel page automation done...
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:38:19 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:38:19 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:38:19 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:38:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:38:19 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:38:19 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:38:19 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:38:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:44:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:44:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:44:55 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:44:56 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:44:56 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:44:56 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:44:56 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:03 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 09:45:08 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 09:45:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:45:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:45:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:45:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:45:13 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:45:13 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:45:13 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:13 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 09:45:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:45:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:45:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:45:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:45:18 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:45:18 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:45:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:18 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 09:45:23 INFO  CabPage:201 - Cab automation done
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:45:23 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:45:23 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:45:23 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:45:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:45:23 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:45:23 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:45:23 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:45:23 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:45:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:45:38 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:45:38 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:45:38 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:45:38 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:45:38 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:45:43 INFO  GiftCardPage:84 - Giftcard page automation started...
+2026-05-25 09:45:43 INFO  GiftCardPage:85 - Fill out all details on the gift card..
+2026-05-25 09:46:04 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:05 INFO  GiftCardPage:132 - Giftcard page automation done...
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:46:06 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:46:06 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:46:06 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:46:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:46:06 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:46:06 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:46:06 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:46:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:46:28 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:46:28 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:46:28 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:46:28 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:46:28 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:46:28 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:46:28 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:46:36 INFO  HotelPage:69 - Hotel page automation started...
+2026-05-25 09:46:36 INFO  HotelPage:70 - Navigate to hotel page..
+2026-05-25 09:46:48 INFO  HotelPage:126 - Set the date and time..
+2026-05-25 09:46:54 INFO  HotelPage:151 - Extract the number of adults..
+2026-05-25 09:46:59 INFO  HotelPage:182 - Hotel page automation done...
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:46:59 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:46:59 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:46:59 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:46:59 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 09:46:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 09:47:00 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 09:47:00 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 09:47:00 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 09:47:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:41:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:41:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:41:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:41:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:41:44 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:41:44 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:41:44 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:41:56 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 12:42:02 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 12:42:07 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 12:42:13 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 12:42:18 INFO  CabPage:201 - Cab automation done
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:42:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:42:18 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:42:18 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:42:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:42:18 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:42:18 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:42:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:42:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:42:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:42:18 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:42:18 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:42:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:42:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:42:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:42:19 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:42:19 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:42:19 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:42:19 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:42:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:42:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:42:36 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:42:36 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:42:36 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:42:36 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:42:36 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:42:51 INFO  BaseClass:68 - Giftcard page automation started...
+2026-05-25 12:42:51 INFO  BaseClass:69 - Fill out all details on the gift card..
+2026-05-25 12:43:15 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:15 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:16 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:16 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:16 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:17 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:17 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 12:43:18 INFO  BaseClass:110 - Giftcard page automation done...
+2026-05-25 12:43:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:43:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:43:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:43:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:43:18 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:43:18 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:43:18 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:43:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:43:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:43:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:43:34 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:43:34 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:43:34 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:43:34 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 12:43:40 INFO  HotelPage:69 - Hotel page automation started...
+2026-05-25 12:43:40 INFO  HotelPage:70 - Navigate to hotel page..
+2026-05-25 12:44:11 WARN  HotelPage:103 - City not found in suggestions, selecting manually
+2026-05-25 12:44:13 INFO  HotelPage:126 - Set the date and time..
+2026-05-25 12:44:20 INFO  HotelPage:151 - Extract the number of adults..
+2026-05-25 12:44:27 INFO  HotelPage:182 - Hotel page automation done...
+2026-05-25 12:44:27 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 12:44:27 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 12:44:27 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 12:44:27 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 12:44:27 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 12:44:27 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 12:44:27 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:37:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:37:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:37:23 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:37:25 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:37:26 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:37:26 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:37:26 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:37:36 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 13:37:49 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 13:37:54 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 13:38:00 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 13:38:05 INFO  CabPage:201 - Cab automation done
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:05 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:05 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:05 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:05 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:05 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:05 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:05 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:06 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:06 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:06 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:06 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:06 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:06 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:06 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:38:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:24 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:24 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:24 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:24 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:24 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:38:30 INFO  BaseClass:68 - Giftcard page automation started...
+2026-05-25 13:38:30 INFO  BaseClass:69 - Fill out all details on the gift card..
+2026-05-25 13:38:56 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:56 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:57 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:57 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:57 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:58 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:58 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:38:59 INFO  BaseClass:110 - Giftcard page automation done...
+2026-05-25 13:38:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:38:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:38:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:38:59 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:38:59 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:38:59 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:38:59 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:39:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:39:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:39:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:39:17 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:39:17 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:39:17 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:39:17 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:39:23 INFO  HotelPage:69 - Hotel page automation started...
+2026-05-25 13:39:23 INFO  HotelPage:70 - Navigate to hotel page..
+2026-05-25 13:39:47 WARN  HotelPage:103 - City not found in suggestions, selecting manually
+2026-05-25 13:39:49 INFO  HotelPage:126 - Set the date and time..
+2026-05-25 13:39:56 INFO  HotelPage:151 - Extract the number of adults..
+2026-05-25 13:40:01 INFO  HotelPage:182 - Hotel page automation done...
+2026-05-25 13:40:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:40:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:40:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:40:01 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:40:01 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:40:01 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:40:01 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:40:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:40:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:40:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:40:59 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:00 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:00 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:41:07 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 13:41:18 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 13:41:23 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 13:41:28 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 13:41:34 INFO  CabPage:201 - Cab automation done
+2026-05-25 13:41:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:41:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:41:34 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:41:34 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:34 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:34 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:34 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:41:35 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:35 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:35 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:41:35 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:35 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:35 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:41:35 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:41:35 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:35 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:35 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:35 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:41:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:41:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:41:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:41:53 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:41:53 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:41:53 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:41:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:42:01 INFO  BaseClass:68 - Giftcard page automation started...
+2026-05-25 13:42:01 INFO  BaseClass:69 - Fill out all details on the gift card..
+2026-05-25 13:42:23 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:24 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:24 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:25 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:25 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:25 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:26 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 13:42:26 INFO  BaseClass:110 - Giftcard page automation done...
+2026-05-25 13:42:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:42:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:42:26 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:42:26 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:42:26 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:42:26 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:42:27 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:42:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:42:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:42:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:42:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:42:43 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:42:43 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:42:43 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 13:43:03 INFO  HotelPage:69 - Hotel page automation started...
+2026-05-25 13:43:03 INFO  HotelPage:70 - Navigate to hotel page..
+2026-05-25 13:43:26 WARN  HotelPage:103 - City not found in suggestions, selecting manually
+2026-05-25 13:43:28 INFO  HotelPage:126 - Set the date and time..
+2026-05-25 13:43:35 INFO  HotelPage:151 - Extract the number of adults..
+2026-05-25 13:43:41 INFO  HotelPage:182 - Hotel page automation done...
+2026-05-25 13:43:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 13:43:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 13:43:41 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 13:43:41 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 13:43:41 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 13:43:41 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 13:43:41 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:29:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:29:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:29:03 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:29:05 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:29:06 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:29:06 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:29:06 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:29:18 INFO  CabPage:63 - Cab page automation started..
+2026-05-25 14:29:37 INFO  CabPage:79 - Enter Source and Destination
+2026-05-25 14:29:42 INFO  CabPage:103 - Select the pickup date and timing...
+2026-05-25 14:29:49 INFO  CabPage:155 - Filter and extract lowest price
+2026-05-25 14:29:53 INFO  CabPage:201 - Cab automation done
+2026-05-25 14:29:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:29:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:29:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:29:53 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:29:53 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:29:53 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:29:53 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:29:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:29:53 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:29:54 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:29:54 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:29:54 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:29:54 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:29:54 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:29:54 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:29:54 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:29:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:29:55 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:29:55 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:29:55 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:29:55 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:30:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:30:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:30:15 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:30:15 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:30:15 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:30:15 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:30:15 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:30:22 INFO  BaseClass:68 - Giftcard page automation started...
+2026-05-25 14:30:22 INFO  BaseClass:69 - Fill out all details on the gift card..
+2026-05-25 14:30:57 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:57 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:58 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:58 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:58 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:59 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:30:59 INFO  BaseClass:117 - Giftcard page automation done...
+2026-05-25 14:31:00 INFO  BaseClass:110 - Giftcard page automation done...
+2026-05-25 14:31:00 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:31:00 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:31:00 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:31:00 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:31:00 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:31:00 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:31:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:31:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:31:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:31:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:31:20 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:31:20 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:31:20 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:31:20 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
+2026-05-25 14:31:27 INFO  HotelPage:69 - Hotel page automation started...
+2026-05-25 14:31:27 INFO  HotelPage:70 - Navigate to hotel page..
+2026-05-25 14:31:44 WARN  HotelPage:104 - City not found in suggestions, selecting manually
+2026-05-25 14:31:47 INFO  HotelPage:146 - Set the date and time..
+2026-05-25 14:31:54 INFO  HotelPage:171 - Extract the number of adults..
+2026-05-25 14:31:59 INFO  HotelPage:202 - Hotel page automation done...
+2026-05-25 14:31:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-25 14:31:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-05-25 14:31:59 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-05-25 14:32:00 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-05-25 14:32:00 DEBUG ZipPackage:607 - Save content types part
+2026-05-25 14:32:00 DEBUG ZipPackage:611 - Save package relationships
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'docProps/app.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'docProps/core.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/printerSettings/printerSettings1.bin'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/sharedStrings.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/styles.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/theme/theme1.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/workbook.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet1.xml'
+2026-05-25 14:32:00 DEBUG ZipPackage:625 - Save part 'xl/worksheets/sheet2.xml'
